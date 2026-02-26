@@ -1,0 +1,74 @@
+/* Apex Dashboard Enhancer - injected styles */
+
+#apex-enhancer-stats {
+  margin-bottom: 24px;
+  padding: 16px 20px;
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+#apex-enhancer-stats h3 {
+  margin: 0 0 14px 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e293b;
+  border-bottom: 2px solid #0073aa;
+  padding-bottom: 8px;
+}
+
+.apex-enhancer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px 20px;
+}
+
+.apex-enhancer-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.apex-enhancer-stat__label {
+  font-size: 0.75rem;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.apex-enhancer-stat__value {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.apex-enhancer-stat__value.positive {
+  color: #16a34a;
+}
+
+.apex-enhancer-stat__value.negative {
+  color: #dc2626;
+}
+
+/* Account balance chart container (replacement) */
+#apex-enhancer-balance-chart-wrap {
+  width: 100%;
+  height: 380px;
+  margin-top: 8px;
+  padding: 12px;
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+#apex-enhancer-balance-chart-wrap canvas {
+  max-width: 100%;
+}
+
+.apex-enhancer-chart-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 8px;
+}

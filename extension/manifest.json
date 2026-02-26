@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Apex Dashboard Enhancer",
+  "version": "1.0.0",
+  "description": "Adds Trading Stats (PnL, win rate, profit factor) and an Account Balance chart to Apex Trader Funding dashboard.",
+  "permissions": [],
+  "host_permissions": [
+    "https://dashboard.apextraderfunding.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://dashboard.apextraderfunding.com/member/account/trading*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
